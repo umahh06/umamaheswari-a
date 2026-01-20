@@ -31,7 +31,7 @@ I enjoy transforming ideas into responsive interfaces while strengthening my **c
 ## 🔗 Connect With Me
 
 <p>
-  <a href="https://www.linkedin.com/in/umamaheswari-arthanarisamy-96116a320" target="_blank">
+  <a href="www.linkedin.com/in/umamaheswari-btech06" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
   &nbsp;&nbsp;
