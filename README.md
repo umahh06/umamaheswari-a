@@ -68,7 +68,13 @@ I'm a final-year **B.Tech Artificial Intelligence & Data Science** student who e
 <td>June 8 – September 8 · 3 months</td>
 </tr>
 <tr>
-<td colspan="2">📌 <i>Add 2–3 lines here on what you built or contributed during this internship — happy to help you word it once you share the details.</i></td>
+<td colspan="2">📌 <i>Developed responsive full-stack web applications.
+- Built interactive data visualization dashboards.
+- Integrated frontend with backend REST APIs.
+- Managed database operations and data processing.
+- Improved UI, performance, and responsiveness.
+- Collaborated using Git and Agile development practices.
+- Participated in testing, debugging, and deployment..</i></td>
 </tr>
 <tr><td colspan="2"><hr/></td></tr>
 <tr>
@@ -81,15 +87,7 @@ Engineered an AI system to predict cow heat cycles, supporting farmer breeding d
 </td>
 </tr>
 <tr><td colspan="2"><hr/></td></tr>
-<tr>
-<td width="30%"><b>Dev Technologies</b><br/><sub>Java Full Stack Training</sub></td>
-<td></td>
-</tr>
-<tr>
-<td colspan="2">
-Completed hands-on training in Java full-stack development — React (frontend), Java (backend), and MongoDB.
-</td>
-</tr>
+
 </table>
 
 ---
@@ -137,9 +135,9 @@ Completed hands-on training in Java full-stack development — React (frontend),
 ### 📫 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/placeholder"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/placeholder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://placeholder.dev"><img src="https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/umamaheswari-btech06/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/umahh06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="umamaheswari-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="mailto:umamaheswaribtech06@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
